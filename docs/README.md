@@ -13,7 +13,7 @@ The banner, menu and sidebar are repeated on each page, so edit them in all five
 
 ## Editing
 - Every piece of text has a Chinese and an English version side by side: `<span lang="zh-Hant">…</span><span lang="en">…</span>`. Update both.
-- Photo: replace `assets/photo.svg` with your own image (e.g. `assets/photo.jpg`) and update the `<img src>` in `index.html`.
+- Photo: replace `assets/photo.jpg` (about 480px wide is enough).
 - CV: replace `cv/Yi-Pin_Chen_CV.pdf`.
 
 ## Publishing on GitHub Pages
