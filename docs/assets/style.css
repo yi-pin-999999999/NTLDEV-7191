@@ -61,8 +61,7 @@ a:hover { text-decoration-thickness: 2px; }
 .header-image {
   display: block; height: 200px; margin-top: 0;
   background:
-    linear-gradient(rgba(122,31,43,0.55), rgba(86,21,32,0.75)),
-    url("header.jpg") center / cover no-repeat,
+    
     linear-gradient(120deg, #561520, #7a1f2b 55%, #9b3442);
   border-bottom: 1px solid var(--line);
 }
@@ -147,3 +146,8 @@ footer { border-top: 1px solid var(--line); text-align: center; color: var(--mut
   .layout { display: block; }
   main { border: 0; }
 }
+
+/* Images floated beside text, as on the WordPress site */
+.alignleft { float: left; margin: 4px 24px 12px 0; }
+main h2:not(.page-title) { clear: both; }
+@media (max-width: 560px) { .alignleft { float: none; display: block; margin: 0 0 16px; } }
